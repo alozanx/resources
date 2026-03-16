@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_2" data-name="Capa 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 371.63 98.21">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: -.07em;
+      }
+
+      .cls-2 {
+        letter-spacing: -.04em;
+      }
+
+      .cls-3 {
+        font-family: Inter-Medium, Inter;
+        font-size: 82.81px;
+        font-variation-settings: 'opsz' 14, 'wght' 500;
+        font-weight: 500;
+      }
+    </style>
+  </defs>
+  <g id="Capa_1-2" data-name="Capa 1">
+    <text class="cls-3" transform="translate(0 71.53)"><tspan x="0" y="0">RESE</tspan><tspan class="cls-2" x="207.02" y="0">D</tspan><tspan class="cls-1" x="263.75" y="0">A</tspan><tspan x="316.6" y="0">®</tspan></text>
+  </g>
+</svg>
